@@ -17,7 +17,7 @@ java -jar target/infoprojekt-1.0-SNAPSHOT.jar
 Or run the main class directly from Maven:
 
 ```bash
-mvn compile exec:java -Dexec.mainClass=de.neodefender.infoprojekt.Main
+mvn compile exec:java -Dexec.mainClass=Main
 ```
 
 ## Project layout
@@ -28,6 +28,5 @@ mvn compile exec:java -Dexec.mainClass=de.neodefender.infoprojekt.Main
 └── src
     └── main
         └── java
-            └── de/neodefender/infoprojekt
-                └── Main.java
+            └── Main.java
 ```

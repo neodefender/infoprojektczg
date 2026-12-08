@@ -1,5 +1,3 @@
-package de.neodefender.infoprojekt;
-
 public class Main {
 
     public static void main(String[] args) {
